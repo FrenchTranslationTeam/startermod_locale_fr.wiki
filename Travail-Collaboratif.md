@@ -16,13 +16,11 @@ Travail collaboratif sur le projet de traduction française StoneHearth.
 
 ```Git
 $ git fetch
-
-         branch "example_translate"
-          |
-          v
-      c---d
-     /
-a---b  branch "master"
+   
+branch local "master"
+|
+v
+a---b  branch "master" (cloud)
     ^
     |
     tag "v1.0"
