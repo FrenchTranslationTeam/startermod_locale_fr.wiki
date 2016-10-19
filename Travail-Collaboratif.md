@@ -41,7 +41,8 @@ Puis vous devez pointer sur cette branch pour que l'écrire se fasse dessus en f
 `git checkout example_translate`
 
 ```Git
-$ git fetch
+$ git branch example_translate
+$ git checkout example_translate
 
      branch "example_translate"
       |
