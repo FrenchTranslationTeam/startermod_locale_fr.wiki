@@ -58,6 +58,20 @@ a---b  branch "master"
 4- A partir d'ici vous pouvez travailler autant de temps que vous voulez sur votre contenu.
 Il reste cependant bon de faire des commits sur votre branch local ou branch cloud après chaque étape importante de traduction (avec des descriptions en anglais : pour éviter les accents et autre ponctuation de la langue française qui posent problème).
 
+```Git
+$ git commit -m "Example update - line 5 to 6"
+
+         branch "example_translate" (message : "Example update - line 5 to 6")
+          |      
+          v
+      c---d
+     /
+a---b  branch "master"
+    ^
+    |
+    tag "v1.0"
+```
+
 5- Dès le premier commit sur la branch cloud, vous pouvez faire une demande de "Pull Request", afin de voir vos modifications avec un niveau d'interface et aussi pour partager le fait que votre travail est en cours et qu'il constitue les points en questions. Cela permet aussi de réserver certaine partie du Json.
 
 6- Quand vous avez achevez le travail sur votre branch, il vous faut la merge avec la production (si elle a été accepté par les autres contributeurs); Mais __ATTENTION__ ce n'est pas si simple, il vous faut avant tout vous dire que d'autre on travaillé et qu'il serait dommage de supprimer leurs travaux. Pour cela, il vous faut faire remonter l'ensemble de vos commits, au dessus du dernier commit de la master cloud (Je précise qu'il faut que votre local master soit à jours : voir les points 1 et 2). Pour ce faire il vous faut faire un __rebase__ .
