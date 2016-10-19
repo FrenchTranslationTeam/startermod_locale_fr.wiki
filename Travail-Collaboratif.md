@@ -101,7 +101,16 @@ $ git rebase master example_translate
 ```
 
 Si vous faites une étude des branchs avec la commande __log__ : 
-`git log --oneline --graph --decorate --all`
+```Git
+$ git log --oneline --graph --decorate -5 --all
+
+* 88aaaa (origin/example_translate, example_translate) Translation Example By Toto
+* 99aaaa (HEAD, tag: release1_2_1, origin/master, master) Fix translate orc
+* 77ffff (tag: release1_2_0) Translate orc story
+* 4422dd (tag: release1_1_1) Fix translate goblin 
+* 22ccAA (tag: release1_1_0) Translate goblin story
+
+```
 Vous allez voir par magie que tous vos commits ne démarre plus du commit avant le commencement de vos modifications, mais avant le dernier commit actuel de la branch master.
 
 Maintenant votre branch est apte à faire un __merge__ afin que votre travail abouti arrive sur la branch de production.
