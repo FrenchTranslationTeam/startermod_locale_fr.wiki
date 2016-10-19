@@ -125,8 +125,14 @@ $ git log --oneline --graph --decorate -5 --all
 Vous allez voir par magie que tous vos commits ne démarre plus du commit avant le commencement de vos modifications, mais avant le dernier commit actuel de la branch master.
 
 Maintenant votre branch est apte à faire un __merge__ afin que votre travail abouti arrive sur la branch de production.
-`git checkout origin master
-git merge example_translate`
+```Git
+$ git checkout origin master
+$ git merge example_translate
+
+          C'---D'---G' example_translate
+         /          \
+ A---B---E---F---H---I master
+```
 (il faut savoir que le merge cloture automatiquement le Pull Request que vous aviez créé dans l'interface du site gitHub.)
 
 Voila, maintenant vous connaissez les bonnes pratiques d'un git.
