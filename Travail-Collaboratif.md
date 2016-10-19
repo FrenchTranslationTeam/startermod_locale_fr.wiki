@@ -13,7 +13,8 @@ Travail collaboratif sur le projet de traduction française StoneHearth.
 
 ### Cycle de travail
 1- Avant de commencer le travail sur de la traduction, il faut vérifier que ça branche local (sur votre ordinateur) master soit d'actualité avec celle sur le cloud : pour cela utiliser le __fetch__ .
-`$ git fetch
+`
+$ git fetch
 
          branch 'example_translate'
           |
