@@ -135,7 +135,8 @@ $ git merge example_translate
  A---B---E---F-------I master
                      ^
                      | 
-                     merge example_translate to master (Auto commit, si vous n'avez pas fait de rebase : commit pollution)
+                     merge example_translate to master (Auto commit, 
+                     si vous n'avez pas fait de rebase : commit pollution)
 
 (Avec rebase)
                               example_translate
