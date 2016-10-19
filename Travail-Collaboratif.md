@@ -40,6 +40,20 @@ Il est normal de ne pas travailler sur la master, car vous n'êtes pas seul et q
 Puis vous devez pointer sur cette branch pour que l'écrire se fasse dessus en faisant un __checkout__ dessus.
 `git checkout example_translate`
 
+```Git
+$ git fetch
+
+     branch "example_translate"
+      |
+      v
+      c
+     /
+a---b  branch "master"
+    ^
+    |
+    tag "v1.0"
+```
+
 4- A partir d'ici vous pouvez travailler autant de temps que vous voulez sur votre contenu.
 Il reste cependant bon de faire des commits sur votre branch local ou branch cloud après chaque étape importante de traduction (avec des descriptions en anglais : pour éviter les accents et autre ponctuation de la langue française qui posent problème).
 
