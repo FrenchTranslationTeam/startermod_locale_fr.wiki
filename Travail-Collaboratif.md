@@ -129,9 +129,18 @@ Maintenant votre branch est apte à faire un __merge__ afin que votre travail ab
 $ git checkout origin master
 $ git merge example_translate
 
+(Sans rebase)
           C'---D'---G' example_translate
-         /          \
- A---B---E---F---H---I master
+         /           \
+ A---B---E---F-------I master
+                     ^
+                     | 
+                     merge example_translate to master (Auto commit, si vous n'avez pas fait de rebase : commit pollution)
+
+(Avec rebase)
+                              example_translate
+ A---B---E---F---C'---D'---G' master
+
 ```
 (il faut savoir que le merge cloture automatiquement le Pull Request que vous aviez créé dans l'interface du site gitHub.)
 
