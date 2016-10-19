@@ -83,8 +83,22 @@ a---b  branch "master"
 
 5- Dès le premier commit sur la branch cloud, vous pouvez faire une demande de "Pull Request", afin de voir vos modifications avec un niveau d'interface et aussi pour partager le fait que votre travail est en cours et qu'il constitue les points en questions. Cela permet aussi de réserver certaine partie du Json.
 
-6- Quand vous avez achevez le travail sur votre branch, il vous faut la merge avec la production (si elle a été accepté par les autres contributeurs); Mais __ATTENTION__ ce n'est pas si simple, il vous faut avant tout vous dire que d'autre on travaillé et qu'il serait dommage de supprimer leurs travaux. Pour cela, il vous faut faire remonter l'ensemble de vos commits, au dessus du dernier commit de la master cloud (Je précise qu'il faut que votre local master soit à jours : voir les points 1 et 2). Pour ce faire il vous faut faire un __rebase__ .
-`git rebase master example_translate`
+6- Quand vous avez achevez le travail sur votre branch, il vous faut la merge avec la production (si elle a été accepté par les autres contributeurs); Mais __ATTENTION__ ce n'est pas si simple, il vous faut avant tout vous dire que d'autre ont travaillés et qu'il serait dommage de supprimer leurs travaux.
+
+Pour cela, il vous faut faire remonter l'ensemble de vos commits, au dessus du dernier commit de la master cloud (Je précise qu'il faut que votre local master soit à jours : voir les points 1 et 2). Pour ce faire il vous faut faire un __rebase__ .
+```Git
+(Avant)
+          C---D---G example_translate
+         /
+    A---B---E---F master
+
+$ git rebase master example_translate
+(Après)
+                   C'---D'---G' example_translate
+                  /
+    A---B---E---F master
+
+```
 
 Si vous faites une étude des branchs avec la commande __log__ : 
 `git log --oneline --graph --decorate --all`
