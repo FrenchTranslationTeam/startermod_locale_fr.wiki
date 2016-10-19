@@ -102,11 +102,21 @@ $ git rebase master example_translate
 
 Si vous faites une étude des branchs avec la commande __log__ : 
 ```Git
+(Avant)
 $ git log --oneline --graph --decorate -5 --all
 
 * 99aaaa (HEAD, tag: release1_2_1, origin/master, master) Fix translate orc
 |  * 88aaaa (origin/example_translate, example_translate) Translation Example By Toto
 | /
+* 77ffff (tag: release1_2_0) Translate orc story
+* 4422dd (tag: release1_1_1) Fix translate goblin 
+* 22ccAA (tag: release1_1_0) Translate goblin story
+
+(Après)
+$ git log --oneline --graph --decorate -5 --all
+
+* 5555aa (origin/example_translate, example_translate) Translation Example By Toto
+* 99aaaa (HEAD, tag: release1_2_1, origin/master, master) Fix translate orc
 * 77ffff (tag: release1_2_0) Translate orc story
 * 4422dd (tag: release1_1_1) Fix translate goblin 
 * 22ccAA (tag: release1_1_0) Translate goblin story
