@@ -1,4 +1,4 @@
-Travail coopératif sur le projet de traduction française StoneHearth.
+Travail collaboratif sur le projet de traduction française StoneHearth.
 
 ## Les outils : 
 * Git
