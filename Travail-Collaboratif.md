@@ -27,10 +27,21 @@ a---b  branch "master" (cloud)
 ```
 
 2- Si votre local n'est pas identique à la cloud master, cela veut dire qu'une autre personne a travaillé et publier sa version final sur la branch de production master. Dans ce cas, pas de panique, il vous suffit de faire un __pull__ .
-`git pull origin master`
 Cela va mettre à jour votre local et vous serez à jour pour la suite.
 
 Si votre local est identique à la cloud master, vous pouvez commencer la suite.
+
+```Git
+$ git pull origin master
+   
+    branch local "master"
+    |
+    v
+a---b  branch "master" (cloud)
+    ^
+    |
+    tag "v1.0"
+```
 
 3- Une fois votre local master prêt, il vous faut faire une nouvelle branch de travail.
 Il est normal de ne pas travailler sur la master, car vous n'êtes pas seul et que d'autre peuvent interagir avec la master. Pour cela, vous faites une nouvelle __branch__ suivit du nom du travail que vous allez effectué.
